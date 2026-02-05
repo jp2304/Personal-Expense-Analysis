@@ -1,4 +1,4 @@
-# Personal Expense Behavior Analysis
+# Personal Expense Behaviour Analysis
 
 ## Project Overview
 This project analyzes personal expense data from January to April using Microsoft Excel. The objective is to understand spending behavior, identify major expense categories, and support better budgeting decisions.
@@ -23,3 +23,4 @@ This project analyzes personal expense data from January to April using Microsof
 
 ## Outcome
 An interactive Excel dashboard was created to visualize spending patterns and provide actionable insights for expense optimization.
+
